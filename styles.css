@@ -1,0 +1,243 @@
+/* General Changes*/
+.header {
+  display: flex;
+  text-align: end;
+  align-items: center;
+  flex-wrap: wrap;
+  height: 100%;
+  background-color: #333;
+  justify-content: end;
+}
+
+.title {
+  align-items: center;
+
+}
+
+.menu-icon {
+  display: none; /* hidden by default */
+  font-size: 24px;
+  size: 50px;
+  color: white;
+  cursor: pointer;
+  size: 17px;
+  line-height: 50px;
+  padding-right: 20px;
+
+
+}
+
+.menu-icon :hover{
+  background-color: rgb(9, 100, 9) ;
+  transition: 0.3s;
+}
+
+
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  background-image: url(/background/fond-de-beton-peint.jpg);
+  background-size: cover;  /* Blue concrete background*/
+  background-repeat: no-repeat;
+ 
+}
+
+.welcome {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-left: 5%;
+}
+
+.topnav {
+  overflow: hidden;
+  transition: 1s;
+  width: 100%;
+  text-align: end;
+  align-items: center;
+}
+
+.topnav.show {
+  display: block;  /* or flex if you want horizontal links */
+  background: #eee;
+  padding: 10px;
+}
+
+.topnav a {
+  color: #f2f2f2;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+  line-height: 50px;
+
+}
+
+.topnav a:hover {
+  background-color: rgb(9, 100, 9) ;
+  transition: 0.3s;
+}
+
+.topnav a.active {
+  background-color: #04AA6D;
+  color: white;
+}
+
+.title {
+  font-weight: bold;
+  margin-bottom: 1%;
+}
+
+.description {
+  margin-top: 2%;
+}
+
+/* Home */
+
+.homepage {
+  display: flex;
+  flex-wrap: wrap;
+  
+  
+}
+
+.hometext {
+  flex: 1;
+  text-align: right;
+  padding: 35px;
+}
+
+.homeimage {
+  flex: 1;
+ 
+}
+
+.homeimage img{
+  width: 300px;
+  max-height: 500px;
+  border-radius: 5%;
+  overflow: hidden; /* ensures corners are clipped */
+
+}
+
+
+/* Media changes the words in the header for an Icon */
+@media screen and (max-width: 537px) {
+  .topnav {
+    display: none; /* hide links on small screens */
+    text-align: end;
+  }
+
+    .topnav.show {
+    display: block !important; /* force show when toggled */
+    background: #333;
+    flex-direction: column; /* stack links vertically */
+  }
+
+  .menu-icon {
+    display: block; /* show hamburger icon */
+    cursor: pointer;
+    font-size: 24px;
+    color: white;
+  }
+
+  .menu-icon a:hover {
+  background-color: rgb(9, 100, 9) ;
+  transition: 0.3s;
+}
+  .generaltext {
+    margin-top: -10%;
+  }
+
+  .hometext {
+    text-align: center;
+
+  }
+  .homeimage img {
+    display: block;
+    margin:  auto;
+  };
+}
+
+
+
+/* End Home */
+
+
+
+/* About */
+.generaltext {
+  padding: 16px;
+  min-height: 100vh;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+
+}
+
+
+
+.studies, .experience {
+  flex: 1;
+  padding: 5px;
+}
+
+.studies{
+  text-align: right;
+}
+
+/* This media will keep it screen size on one column to the left */
+@media screen and (max-width: 447px) {
+  .studies, .experience {
+    text-align: left;   /* override */
+    padding-left: 5%;
+    max-width: 300px;   /* restrict horizontal length */
+    word-wrap: break-word; /* break long words if needed */
+
+}}
+
+    
+    /* End About */
+
+    
+/* Formations */
+
+.studies-formations {
+ text-align: auto;
+ padding-left: 20%;
+}
+    /* End Formations */
+
+/* Basic Footer CSS */
+.footer {
+  background-color: #333;   /* dark background */
+  color: #fff;              /* white text */
+  text-align: center;         /* center the text horizontally*/
+  display: flex;              /* enable flexbox */
+  justify-content: center;    /* center horizontally (content) */
+  align-items: center;        /* center vertically */
+  font-size: 14px;          /* smaller text */
+}
+
+
+
+/* Button styling */
+    .info-button {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: #0078d7;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background-color 0.3s ease;
+    }
+
+    .info-button:hover {
+      background-color: #005fa3;
+    }
+
+
+    
